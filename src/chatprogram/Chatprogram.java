@@ -4,6 +4,9 @@
  */
 package chatprogram;
 
+import java.net.*;
+import java.io.*;
+
 /**
  *
  * @author sarmo01
@@ -15,6 +18,8 @@ public class Chatprogram {
      */
     public static void main(String[] args) {
         // TODO code application logic here
+        
+        //Socket socket = new Socket();
     }
     
 }
