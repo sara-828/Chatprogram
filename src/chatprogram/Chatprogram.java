@@ -6,6 +6,7 @@ package chatprogram;
 
 import java.net.*;
 import java.io.*;
+import java.util.Scanner;
 
 /**
  *
@@ -18,8 +19,23 @@ public class Chatprogram {
      */
     public static void main(String[] args) {
         // TODO code application logic here
+        Scanner input = new Scanner (System.in);
         
-        //Socket socket = new Socket();
+
+        int val = input.nextInt();
+        
+        do{
+            System.out.println("Kommandon");
+        System.out.println("1: Lista alla uppkopplade");
+        System.out.println("2: Skicka ett meddelande till någon");  
+        System.out.println("3: Skicka ett meddelande till alla");  
+        System.out.println("4: Avsluta");  
+        
+        
+        
+        System.out.println("");  
+        }while(val!=4);
+        
     }
     
 }
