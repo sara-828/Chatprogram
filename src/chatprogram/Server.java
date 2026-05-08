@@ -22,6 +22,7 @@ public class Server {
     private Socket s = null;
     private ServerSocket ss = null;
     private DataInputStream in = null;
+    //private DataOutputStream out = null;
 
     // Constructor with port
     public Server(int port) {
@@ -47,7 +48,6 @@ public class Server {
 
             // Reads message from client until "Over" is sent
             
-            
             while (!m.equals("Over"))
             {
                 
@@ -55,6 +55,10 @@ public class Server {
                 {
                     m = in.readUTF();
                     System.out.println(m);
+                    
+                    if(m.equals("a")){
+                        System.out.println("aaaaaaaaaaa");
+                    }
 
                 }
                 catch(IOException i)

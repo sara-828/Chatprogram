@@ -8,6 +8,8 @@ package chatprogram;
 
 import java.net.*;
 import java.io.*;
+import java.util.Scanner;
+import java.util.TreeMap;
 
 /**
  *
@@ -26,6 +28,19 @@ public class Client {
         try {
             s = new Socket(addr, port);
             System.out.println("Connected");
+        
+        //PrintWriter out = new PrintWriter(s.getOutputStream(), true);
+        //BufferedReader in = new BufferedReader(new InputStreamReader(s.getInputStream()));
+            System.out.println("Kommandon");
+        System.out.println("1: Lista alla uppkopplade");
+        System.out.println("2: Skicka ett meddelande till någon");  
+        System.out.println("3: Skicka ett meddelande till alla");  
+        System.out.println("4: Avsluta");  
+        System.out.println("");  
+        
+        System.out.println(addr);
+        System.out.println(port);
+      
 
             // Takes input from terminal
             in = new DataInputStream(System.in);
@@ -69,6 +84,9 @@ public class Client {
 
     public static void main(String[] args) {
         Client c = new Client("127.0.0.1", 5000);
+        //Client l = new Client();
+        TreeMap <String, Integer> tm = new TreeMap <>();
+        tm.put("a", 100);
             
     }
 }
