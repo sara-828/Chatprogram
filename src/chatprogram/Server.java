@@ -48,7 +48,7 @@ public class Server {
 
             // Reads message from client until "Over" is sent
             
-            while (!m.equals("Over"))
+            while (!m.equals("4"))
             {
                 
                 try
@@ -57,7 +57,6 @@ public class Server {
                     System.out.println(m);
                     
                     if(m.equals("a")){
-                        System.out.println("aaaaaaaaaaa");
                     }
 
                 }
